@@ -1,0 +1,38 @@
+:root {
+  font-family: "Outfit", sans-serif;
+  color: #f5f1ff;
+  background: #080611;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --bg: #080611;
+  --panel: rgba(18, 14, 35, 0.82);
+  --panel2: rgba(23, 17, 43, 0.94);
+  --line: rgba(192, 155, 255, 0.18);
+  --line2: rgba(192, 155, 255, 0.34);
+  --text: #f5f1ff;
+  --muted: #aaa2c5;
+  --purple: #a879ff;
+  --violet: #8a4dff;
+  --blue: #6b78ff;
+  --pink: #e69bff;
+  --shadow: 0 20px 60px #0007;
+  --glow: 0 0 24px #8b5cff55;
+}
+
+:root[data-theme="light"] {
+  color: #241633;
+  background: #f7f3fc;
+  --bg: #f7f3fc;
+  --panel: #ffffff;
+  --panel2: #fcfaff;
+  --line: rgba(82, 48, 119, 0.16);
+  --line2: rgba(82, 48, 119, 0.28);
+  --text: #241633;
+  --muted: #6a587d;
+  --purple: #8644e2;
+  --violet: #6b35c7;
+  --blue: #4b58e6;
+  --pink: #b84acb;
+  --shadow: 0 12px 35px rgba(50, 30, 80, 0.08);
+  --glow: 0 0 20px rgba(134, 68, 226, 0.2);
+}

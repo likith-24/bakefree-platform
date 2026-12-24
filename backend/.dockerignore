@@ -1,0 +1,9 @@
+target/
+.mvn/
+.idea/
+.vscode/
+*.iml
+.env
+.env.*
+*.log
+HELP.md
